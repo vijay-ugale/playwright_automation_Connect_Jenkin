@@ -1,0 +1,37 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# RAG / ChromaDB
+chroma_db/
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local files
+New Text Document.txt
